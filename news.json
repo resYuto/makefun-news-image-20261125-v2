@@ -1,0 +1,70 @@
+{
+  "kicker": "WORLD NEWS IN ONE PICTURE",
+  "date": "WEDNESDAY 25 NOVEMBER 2026",
+  "lead": {
+    "tag": "MIDDLE EAST · ENERGY",
+    "icon": "flame",
+    "color": "#B3261E",
+    "headline": "Houthis claim drone strike on Saudi Arabia's biggest oil refinery",
+    "detail": "Satellite images show thick black smoke over Ras Tanura. The Saudi-led coalition says it downed 4 drones there; oil prices rose."
+  },
+  "stories": [
+    {
+      "tag": "USA · TRADE",
+      "icon": "percent",
+      "color": "#C2560C",
+      "headline": "US proposes new tariffs on 14 trade partners",
+      "detail": "Section 301 duties, mostly 15–20%, on China, EU, Japan, India and others; months before they apply."
+    },
+    {
+      "tag": "MARKETS · TECH",
+      "icon": "chart",
+      "color": "#1F5FA8",
+      "headline": "Tech stocks plunge, then claw back losses",
+      "detail": "Nasdaq fell over 4% intraday, closed −0.6%. S&P 500 −0.25%, Dow +0.3%."
+    },
+    {
+      "tag": "SPACE · CHINA / PAKISTAN",
+      "icon": "star",
+      "color": "#5B2A86",
+      "headline": "First Pakistani in orbit reaches China's station",
+      "detail": "Muhammad Zeeshan Ali flew on Shenzhou-24: the first foreign astronaut to board Tiangong."
+    },
+    {
+      "tag": "EGYPT",
+      "icon": "fire",
+      "color": "#9A5B00",
+      "headline": "Fuel tanker fire kills 31 on Cairo ring road",
+      "detail": "The tanker overturned and exploded in Warraq, Giza, at rush hour; at least 21 people injured."
+    },
+    {
+      "tag": "PACIFIC",
+      "icon": "shield",
+      "color": "#0F766E",
+      "headline": "Solomons name Australia \"primary security partner\"",
+      "detail": "Treaty signed in Canberra bars foreign military bases; it comes as the 2022 China pact nears expiry."
+    },
+    {
+      "tag": "BANGLADESH · LABOUR",
+      "icon": "factory",
+      "color": "#2E7D32",
+      "headline": "Garment workers' minimum wage set at Tk17,000",
+      "detail": "Up from Tk12,500. Unions want Tk18,000; protesters blocked highways, police fired tear gas."
+    },
+    {
+      "tag": "GREECE",
+      "icon": "ship",
+      "color": "#283593",
+      "headline": "24-hour wage strike keeps ferries in port",
+      "detail": "Metro stoppages, flights grounded at 15 regional airports; about 14,000 marched, police say."
+    },
+    {
+      "tag": "FOOTBALL · CHAMPIONS LEAGUE",
+      "icon": "ball",
+      "color": "#1B1B1B",
+      "headline": "Roma end PSG's perfect run with a 2–2 draw",
+      "detail": "Lille beat Bayern 2–1; Liverpool win 3–0 at Brugge; Barcelona win 4–1 at Sabah."
+    }
+  ],
+  "footer": "Based on reports published up to 12:00 UTC, 26 Nov 2026. Sources: Reuters, AP, AFP, CNBC, NBC News, The National, Dawn, The Daily Star, France 24, UEFA."
+}
